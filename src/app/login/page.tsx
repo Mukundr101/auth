@@ -70,6 +70,9 @@ export default function LoginPage() {
             onClick={onLogin}
             className="p-2 border border-gray-300 rounded-lg mb-4 focus:outline-none focus:border-gray-600">Login here</button>
             <Link href="/signup">Visit Signup page</Link>
+            
+            <br />
+            <Link href="/resetPassword">Reset password</Link>
         </div>
     )
 
